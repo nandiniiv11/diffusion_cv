@@ -1,7 +1,7 @@
 # diffusion_cv
 Understanding how diffusion models work
 
-# Diffusion Internals Lab
+# Diffusion in Depth
 
 **Mechanistic interpretability, DDIM ODE inversion, training-free cross-attention editing, and quantitative sampler dynamics for Latent Diffusion Models — built from first principles without black-box `pipeline()` wrappers.**
 
